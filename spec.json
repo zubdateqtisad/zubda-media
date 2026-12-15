@@ -1,22 +1,112 @@
 {
-  "spec_version": 2,
-  "video": {"width": 1080, "height": 1920, "fps": 30, "min_seconds": 25, "max_seconds": 50},
+  "spec_version": 3,
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "min_seconds": 25,
+    "max_seconds": 50
+  },
   "slides_per_reel": 3,
-  "slide_seconds": {"min": 7.0, "max": 12.0, "base": 3.5, "per_word": 0.22},
-  "intro": {"hold_seconds": 1.6, "shrink_seconds": 0.5, "scale": 2.6},
-  "outro": {"seconds": 4.0, "headline": "هذه أهم أخبار {country} اليوم", "sub": "نلقاكم غداً الساعة 9 صباحاً بتوقيت مسقط"},
-  "stocks": {"exactly_one": true, "must_be_slide": 1,
-             "keywords": ["بورصة", "سهم", "أسهم", "الأسهم", "مؤشر", "التداول", "توزيعات", "أرباح نقدية", "اكتتاب"]},
+  "slide_seconds": {
+    "min": 7.0,
+    "max": 12.0,
+    "base": 3.5,
+    "per_word": 0.22
+  },
+  "intro": {
+    "hold_seconds": 1.6,
+    "shrink_seconds": 0.5,
+    "scale": 2.6
+  },
+  "outro": {
+    "seconds": 4.0,
+    "headline": "هذه أهم أخبار {country} اليوم",
+    "sub": "نلقاكم غداً الساعة {next_time}"
+  },
+  "stocks": {
+    "exactly_one": true,
+    "must_be_slide": 1,
+    "keywords": [
+      "بورصة",
+      "سهم",
+      "أسهم",
+      "الأسهم",
+      "مؤشر",
+      "التداول",
+      "توزيعات",
+      "أرباح نقدية",
+      "اكتتاب"
+    ],
+    "freshness_hours": 72,
+    "note": "On days the country's market is closed, the stocks slide may report the last trading session (up to 72h old)."
+  },
   "freshness_hours": 24,
-  "text_limits": {"headline_chars": 60, "body_chars": 170},
+  "text_limits": {
+    "headline_chars": 60,
+    "body_chars": 170
+  },
   "music": "assets/music/zubda-theme.m4a",
   "countries": {
-    "oman":    {"name": "عُمان",    "color": [213, 18, 47]},
-    "saudi":   {"name": "السعودية", "color": [0, 150, 80]},
-    "qatar":   {"name": "قطر",      "color": [138, 21, 56]},
-    "uae":     {"name": "الإمارات", "color": [201, 162, 92]},
-    "kuwait":  {"name": "الكويت",   "color": [64, 169, 235]},
-    "bahrain": {"name": "البحرين",  "color": [32, 190, 180]},
-    "gulf":    {"name": "الخليج",   "color": [213, 18, 47]}
+    "oman": {
+      "name": "عُمان",
+      "color": [
+        213,
+        18,
+        47
+      ],
+      "publish_muscat": "08:00",
+      "next_time": "8 صباحاً بتوقيت مسقط"
+    },
+    "saudi": {
+      "name": "السعودية",
+      "color": [
+        0,
+        150,
+        80
+      ],
+      "publish_muscat": "21:00",
+      "next_time": "8 مساءً بتوقيت الرياض"
+    },
+    "qatar": {
+      "name": "قطر",
+      "color": [
+        138,
+        21,
+        56
+      ],
+      "publish_muscat": "13:30",
+      "next_time": "12:30 ظهراً بتوقيت الدوحة"
+    },
+    "uae": {
+      "name": "الإمارات",
+      "color": [
+        201,
+        162,
+        92
+      ],
+      "publish_muscat": "09:00",
+      "next_time": "9 صباحاً بتوقيت الإمارات"
+    },
+    "kuwait": {
+      "name": "الكويت",
+      "color": [
+        64,
+        169,
+        235
+      ],
+      "publish_muscat": "12:30",
+      "next_time": "11:30 صباحاً بتوقيت الكويت"
+    },
+    "bahrain": {
+      "name": "البحرين",
+      "color": [
+        32,
+        190,
+        180
+      ],
+      "publish_muscat": "13:45",
+      "next_time": "12:45 ظهراً بتوقيت المنامة"
+    }
   }
 }

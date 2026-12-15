@@ -32,8 +32,10 @@ def check(story_path, reel_path=None):
         try:
             pub = datetime.fromisoformat(s.get("published", "")).replace(tzinfo=MUSCAT) if len(s.get("published","")) > 10 else \
                   datetime.fromisoformat(s.get("published", "") + "T23:59").replace(tzinfo=MUSCAT)
-            if now - pub > timedelta(hours=SPEC["freshness_hours"] + 24 if len(s.get("published","")) <= 10 else SPEC["freshness_hours"]):
-                errs.append(f"slide {i}: published {s.get('published')} is older than {SPEC['freshness_hours']}h")
+            limit = SPEC["stocks"]["freshness_hours"] if s.get("category") == "stocks" else SPEC["freshness_hours"]
+            if len(s.get("published", "")) <= 10: limit += 24
+            if now - pub > timedelta(hours=limit):
+                errs.append(f"slide {i}: published {s.get('published')} is older than {limit}h")
         except ValueError:
             errs.append(f"slide {i}: bad published value {s.get('published')!r} (use YYYY-MM-DDTHH:MM, Muscat time)")
     cap = os.path.splitext(story_path)[0] + ".caption.txt"

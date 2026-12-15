@@ -67,13 +67,13 @@ def news_layer(s, i, n):
         rtext(d, 1470, "المصدر: " + s["source"], F("Regular", 28), MUTED)
     return content(draw)
 
-def outro_layer(country, sources):
+def outro_layer(country, sources, next_time):
     o = SPEC["outro"]
     def draw(d):
         hf = F("Bold", 92); y = 560
         for ln in wrap(d, o["headline"].format(country=country), hf, R - L - 20): rtext(d, y, ln, hf, WHITE); y += 121
         y += 30
-        for ln in wrap(d, o["sub"], F("Regular", 42), R - L - 200): rtext(d, y, ln, F("Regular", 42), BODY); y += 66
+        for ln in wrap(d, o["sub"].format(next_time=next_time), F("Regular", 42), R - L - 200): rtext(d, y, ln, F("Regular", 42), BODY); y += 66
         rtext(d, 1470, "المصادر: " + "، ".join(dict.fromkeys(sources)), F("Regular", 28), MUTED)
     return content(draw)
 
@@ -95,7 +95,7 @@ def main(src, dst):
     bgimg = Image.new("RGB", (W, H), BG); bgarr = np.asarray(bgimg, dtype=np.float32)
     seq = [("intro", None, it["hold_seconds"] + it["shrink_seconds"] + 0.3)]
     for i, s in enumerate(news, 1): seq.append(("news", news_layer(s, i, n), slide_seconds(s)))
-    seq.append(("outro", outro_layer(name, [s["source"] for s in news]), SPEC["outro"]["seconds"]))
+    seq.append(("outro", outro_layer(name, [s["source"] for s in news], ctry["next_time"]), SPEC["outro"]["seconds"]))
     total = sum(x[2] for x in seq)
     seg_w = (R - L - 12 * (n - 1)) / n
     df = F("Regular", 30)
