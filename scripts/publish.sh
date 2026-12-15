@@ -11,7 +11,7 @@ URL="https://raw.githubusercontent.com/zubdateqtisad/zubda-media/main/$FILE"
 curl -sfI "$URL" >/dev/null || { echo "Media not public yet: $URL" >&2; exit 1; }
 if [ "$TYPE" = reel ]; then
   RES=$(curl -s -X POST "$API/$IG/media" --form-string media_type=REELS --form-string "video_url=$URL" \
-        --form-string share_to_feed=true --form-string "caption=$(cat "$CAPTION_FILE")")
+        --form-string share_to_feed=true --form-string thumb_offset=${THUMB_MS:-5000} --form-string "caption=$(cat "$CAPTION_FILE")")
 else
   RES=$(curl -s -X POST "$API/$IG/media" --form-string "image_url=$URL" --form-string "caption=$(cat "$CAPTION_FILE")")
 fi
