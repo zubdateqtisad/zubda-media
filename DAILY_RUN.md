@@ -15,7 +15,8 @@ Find 3 economic news items about COUNTRY, from official or reputable sources (ce
 statistics centre, stock exchange, official news agency, sovereign/ratings agencies, company disclosures,
 major local papers quoting them). Rules:
 - Slide 1 = the stock market (main index close: level, % change, one highlight). Exactly one stocks slide.
-- Slides 2-3 = different non-stock categories (trade, fiscal, energy, banking, labour, projects, inflation...),
+- Slides 2-3 = different non-stock categories (trade, fiscal, banking, labour, projects, inflation...),
+  NO energy/oil/gas news (owner, 16.12.2026: energy will get its own separate post),
   with NO stock-market words.
 - Every figure must be in the source. Note each item's url and publication time (Muscat).
 - Headline <= 60 chars, body <= 170 chars, simple Arabic for a general audience.
