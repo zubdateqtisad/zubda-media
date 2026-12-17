@@ -1,0 +1,30 @@
+{
+  "country": "qatar",
+  "date": "17.12.2026",
+  "slides": [
+    {
+      "category": "stocks",
+      "headline": "بورصة قطر تغلق منخفضة 0.42% عند 10,448.62 نقطة",
+      "body": "المؤشر العام فقد 44.05 نقطة في جلسة الأربعاء، وارتفعت أسهم 17 شركة مقابل تراجع 34، بتداولات بلغت 376.2 مليون ريال.",
+      "source": "بورصة قطر (قنا)",
+      "url": "https://marsalqatar.qa/post/94254/%D9%85%D8%A4%D8%B4%D8%B1-%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D9%82%D8%B7%D8%B1-%D9%8A%D8%BA%D9%84%D9%82-%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A7%D8%AA%D9%87-%D9%85",
+      "published": "2026-12-16T17:26"
+    },
+    {
+      "category": "finance",
+      "headline": "قطر والإمارات تستحوذان على 72% من سندات الدين الرقمية",
+      "body": "تقرير «فيتش»: البلدان يملكان نحو 72% من سندات الدين الرقمية القائمة في الأسواق الناشئة، وقطر ثامن أكبر مُصدر عالمياً، والسوق العالمي تجاوز 17 مليار دولار.",
+      "source": "فيتش (ذا بننسولا)",
+      "url": "https://thepeninsulaqatar.com/article/17/12/2026/qatar-emerges-as-leading-force-in-gccs-digital-debt-securities-market",
+      "published": "2026-12-17T10:16"
+    },
+    {
+      "category": "growth",
+      "headline": "الاقتصاد غير الهيدروكربوني في قطر ينمو 2.6%",
+      "body": "مجلس التخطيط الوطني: الناتج غير الهيدروكربوني نما 2.6% على أساس سنوي في الربع الثاني، فيما خفّض مصرف قطر المركزي نسبة الاحتياطي الإلزامي لدعم السيولة.",
+      "source": "مجلس التخطيط الوطني (قنا / الخليج تايمز)",
+      "url": "https://www.gulf-times.com/article/740401/business/business-sector-bolsters-qatars-economic-resilience-amid-regional-challenges",
+      "published": "2026-12-16T19:18"
+    }
+  ]
+}
