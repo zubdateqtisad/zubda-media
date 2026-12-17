@@ -1,0 +1,4 @@
+media_id=18113220893095043
+story_id=18179813617455990
+permalink=unavailable (Graph API GET returned error 100 after publish; check profile)
+published_utc=2026-12-17T08:35:31+0000
