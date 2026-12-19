@@ -18,6 +18,10 @@ major local papers quoting them). Rules:
 - Slides 2-3 = different non-stock categories (trade, fiscal, banking, labour, projects, inflation...),
   NO energy/oil/gas news (owner, 16.12.2026: energy will get its own separate post),
   with NO stock-market words.
+- NO REPEATS (owner, 19.12.2026): before choosing, read ALL earlier `stories/<COUNTRY>-*.json` files and never
+  use a news item (same event, announcement, project or topic angle) that an earlier reel of this country already
+  covered, even from a different source or with new wording. The stocks slide must also differ from the last reel
+  (e.g. use the weekly summary when the market was closed). check_story.py fails on a reused url or a similar item.
 - Every figure must be in the source. Note each item's url and publication time (Muscat).
 - Headline <= 60 chars, body <= 170 chars, simple Arabic for a general audience.
 

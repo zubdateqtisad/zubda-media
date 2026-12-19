@@ -8,6 +8,28 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SPEC = json.load(open(f"{ROOT}/spec.json", encoding="utf-8"))
 MUSCAT = timezone(timedelta(hours=4))
 
+def _words(t):
+    import re
+    t = re.sub(r"[ًٌٍَُِّْـ]", "", t).replace("أ", "ا").replace("إ", "ا").replace("آ", "ا").replace("ة", "ه").replace("ى", "ي")
+    return {w[2:] if w.startswith("ال") and len(w) > 4 else w for w in re.findall(r"[\w%.,]+", t) if len(w) > 2}
+
+def repeats(story_path, st):
+    """No news item may repeat one used in an earlier reel of the same country (owner, 19.12.2026):
+    same source url, or a non-stocks headline that overlaps an earlier one by 30%+ of its words."""
+    errs = []; d = os.path.dirname(os.path.abspath(story_path)); me = os.path.basename(story_path)
+    for f in sorted(os.listdir(d)):
+        if not (f.startswith(st.get("country", "") + "-") and f.endswith(".json")) or f >= me: continue
+        old = json.load(open(os.path.join(d, f), encoding="utf-8")).get("slides", [])
+        for i, s in enumerate(st.get("slides", []), 1):
+            for o in old:
+                if s.get("url") and s.get("url") == o.get("url"):
+                    errs.append(f"slide {i}: same source url as {f}: {o.get('headline')}")
+                elif s.get("category") != "stocks" and o.get("category") != "stocks":
+                    a, b = _words(s.get("headline", "") + " " + s.get("body", "")), _words(o.get("headline", "") + " " + o.get("body", ""))
+                    if a and b and len(a & b) / min(len(a), len(b)) >= 0.3:
+                        errs.append(f"slide {i}: looks like an item already used in {f}: {o.get('headline')}")
+    return errs
+
 def check(story_path, reel_path=None):
     st = json.load(open(story_path, encoding="utf-8")); errs = []
     now = datetime.now(MUSCAT)
@@ -38,6 +60,7 @@ def check(story_path, reel_path=None):
                 errs.append(f"slide {i}: published {s.get('published')} is older than {limit}h")
         except ValueError:
             errs.append(f"slide {i}: bad published value {s.get('published')!r} (use YYYY-MM-DDTHH:MM, Muscat time)")
+    errs += repeats(story_path, st)
     cap = os.path.splitext(story_path)[0] + ".caption.txt"
     if not os.path.exists(cap): errs.append(f"missing caption file {cap}")
     if reel_path:
