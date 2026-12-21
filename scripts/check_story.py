@@ -46,6 +46,7 @@ def check(story_path, reel_path=None):
     for i, s in enumerate(sl, 1):
         for f in ("headline", "body", "source", "url", "published", "category"):
             if not s.get(f): errs.append(f"slide {i}: missing {f}")
+        if s.get("image") and not os.path.exists(os.path.join(ROOT, s["image"])): errs.append(f"slide {i}: image file not found {s['image']}")
         if len(s.get("headline", "")) > lim["headline_chars"]: errs.append(f"slide {i}: headline too long")
         if len(s.get("body", "")) > lim["body_chars"]: errs.append(f"slide {i}: body too long")
         if s.get("category") != "stocks":

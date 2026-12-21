@@ -1,7 +1,9 @@
 """Variant of make_reel.py (test, owner 21.12.2026): each news slide shows a photo in the top
 half and the news text in the bottom half. Intro, header, bars, outro and music are unchanged.
-Each slide in the story may add: "image" (path relative to the repo) and "image_credit"
-(author + licence, shown small on the photo as the licence requires).
+Each slide in the story may add: "image" (path relative to the repo, e.g.
+assets/news_images/<country>-<date>-<n>.jpg) and "image_credit" (author + licence, shown small on
+the photo when the licence requires it). A slide without "image" keeps the text in the bottom half and leaves
+the top half plain (owner, 21.12.2026: the owner sends the missing photo by email).
 Usage: python3 scripts/make_reel_img.py stories/<file>.json reels/<out>.mp4"""
 import sys, os
 import numpy as np
