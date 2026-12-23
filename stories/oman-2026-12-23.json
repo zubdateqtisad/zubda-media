@@ -1,0 +1,32 @@
+{
+  "country": "oman",
+  "date": "23.12.2026",
+  "slides": [
+    {
+      "category": "stocks",
+      "headline": "بورصة مسقط ترتفع 0.12% إلى 7,427 نقطة",
+      "body": "قطاع الخدمات صعد 0.38%، وقفز سهما «الوطنية للبسكويت» و«عُمان كلورين» 10% لكل منهما، بينما تراجعت قيمة التداول 23% إلى 44.8 مليون ريال.",
+      "source": "بورصة مسقط، مباشر",
+      "url": "https://www.mubasher.info/news/21594331",
+      "published": "2026-12-22",
+      "image": "assets/news_images/oman-2026-12-21-1.jpg",
+      "image_credit": "Photo: Gyanibash, CC BY 3.0, Wikimedia Commons"
+    },
+    {
+      "category": "realestate",
+      "headline": "مبيعات العقارات ترتفع 13.7% إلى 1.34 مليار ريال",
+      "body": "من يناير إلى نوفمبر 2026 مقارنة بالفترة نفسها من 2025، رغم تراجع عدد عقود البيع 1.1% إلى 60,902 عقد. أما عقود الرهن فزاد عددها 19.8%.",
+      "source": "المركز الوطني للإحصاء",
+      "url": "https://www.omanobserver.om/article/1201521/business/omans-real-estate-market-maintains-growth-momentum",
+      "published": "2026-12-22T15:38"
+    },
+    {
+      "category": "ports",
+      "headline": "حاويات ميناء صحار تقفز 40.6% في 10 أشهر",
+      "body": "الميناء ناول 967,300 حاوية نمطية حتى أكتوبر 2026، ويتفاوض مع مشغّلين على محطة جديدة تضيف طاقة سنوية تتجاوز 4.5 مليون حاوية.",
+      "source": "ميناء صحار، عُمان أوبزرفر",
+      "url": "https://www.omanobserver.om/article/1201519/business/sohar-advances-plans-for-major-container-expansion",
+      "published": "2026-12-22T15:29"
+    }
+  ]
+}
