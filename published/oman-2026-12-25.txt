@@ -1,0 +1,5 @@
+media_id=17960251143323413
+story_id=none
+permalink=https://www.instagram.com/reel/DhW3xk6NBKn/
+published_utc=2026-12-25T04:01:57Z
+approved_utc=2026-12-25T03:14:52Z
