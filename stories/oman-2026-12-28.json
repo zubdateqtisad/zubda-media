@@ -1,0 +1,33 @@
+{
+  "country": "oman",
+  "date": "28.12.2026",
+  "slides": [
+    {
+      "category": "stocks",
+      "headline": "بورصة مسقط ترتفع 0.57% إلى 7,511 نقطة",
+      "body": "كسب المؤشر نحو 43 نقطة في أولى جلسات الأسبوع، وصعدت القيمة السوقية إلى 39.66 مليار ريال، بينما تراجعت قيمة التداول 7% إلى 52.4 مليون ريال.",
+      "source": "العُمانية",
+      "url": "https://www.omannews.gov.om/topics/ar/7/show/478811",
+      "published": "2026-12-27",
+      "image": "assets/news_images/oman-2026-12-21-1.jpg",
+      "image_credit": "Photo: Gyanibash, CC BY 3.0, Wikimedia Commons"
+    },
+    {
+      "category": "banking",
+      "headline": "القروض والتمويل في عُمان يرتفعان 14.2% خلال عام",
+      "body": "وصل الإجمالي إلى 39.67 مليار ريال بنهاية أكتوبر 2026، وزادت ودائع القطاع الخاص 13.3%، وانخفض متوسط الفائدة على القروض إلى 5.308%.",
+      "source": "العُمانية",
+      "url": "https://omannews.gov.om/topics/ar/7/show/478804/ona",
+      "published": "2026-12-27",
+      "image": "assets/news_images/oman-2026-12-24-2.jpg"
+    },
+    {
+      "category": "trade",
+      "headline": "الصادرات غير النفطية تنمو 12.2% إلى 6.3 مليار ريال",
+      "body": "حتى نهاية أكتوبر 2026 مقارنة بالفترة نفسها من 2025. المعادن الأساسية ومصنوعاتها في الصدارة بـ1.49 مليار ريال، وزادت إعادة التصدير 16.9%.",
+      "source": "المركز الوطني للإحصاء",
+      "url": "https://www.omanobserver.om/article/1201707/business/economy/omans-non-oil-exports-surge-122",
+      "published": "2026-12-27T15:14"
+    }
+  ]
+}
