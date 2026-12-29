@@ -1,0 +1,33 @@
+{
+  "country": "oman",
+  "date": "29.12.2026",
+  "slides": [
+    {
+      "category": "stocks",
+      "headline": "بورصة مسقط تتراجع 0.08% إلى 7,505 نقاط",
+      "body": "خسر المؤشر نحو 6 نقاط، وانخفضت قيمة التداول 10.1% إلى 47.1 مليون ريال، وتجاوزت مبيعات غير العُمانيين مشترياتهم بنحو 326 ألف ريال.",
+      "source": "العُمانية",
+      "url": "https://www.omannews.gov.om/topics/ar/7/show/478881",
+      "published": "2026-12-28",
+      "image": "assets/news_images/oman-2026-12-21-1.jpg",
+      "image_credit": "Photo: Gyanibash, CC BY 3.0, Wikimedia Commons"
+    },
+    {
+      "category": "fiscal",
+      "headline": "الحكومة تقترض 45 مليون ريال عبر أذون الخزانة",
+      "body": "هي أدوات دين قصيرة الأجل خُصصت هذا الأسبوع لمدد 28 و91 و182 يوماً، ومتوسط عائدها السنوي بين 3.85% و4.29%. الحصة الأكبر لأذون 91 يوماً: 23 مليون ريال.",
+      "source": "البنك المركزي العُماني، عبر العُمانية",
+      "url": "https://www.omannews.gov.om/topics/ar/7/show/478884",
+      "published": "2026-12-28",
+      "image": "assets/news_images/oman-2026-12-24-2.jpg"
+    },
+    {
+      "category": "agriculture",
+      "headline": "شمال الشرقية تنتج 340 طناً من العسل في 2026",
+      "body": "تمثل نحو 23% من إنتاج سلطنة عُمان، ويتصدرها عسل السدر بنحو 193 طناً. وفي المحافظة نحو 639 مربّي نحل و41,727 خلية مسجلة.",
+      "source": "جريدة عُمان",
+      "url": "https://www.omandaily.om/article/1217913",
+      "published": "2026-12-28T17:15"
+    }
+  ]
+}
