@@ -1,0 +1,32 @@
+{
+  "country": "oman",
+  "date": "01.01.2027",
+  "slides": [
+    {
+      "category": "stocks",
+      "headline": "بورصة مسقط تخفّض عمولات التداول 37% من فبراير",
+      "body": "ستصبح عمولة الأسهم 0.22% من قيمة الصفقة. وفي آخر جلسات 2026 صعد المؤشر 0.23% إلى 7,530 نقطة، وبلغت قيمة التداول 68.1 مليون ريال.",
+      "source": "العُمانية",
+      "url": "https://www.omannews.gov.om/topics/ar/7/show/479010",
+      "published": "2026-12-31",
+      "image": "assets/news_images/oman-2026-12-21-1.jpg",
+      "image_credit": "Photo: Gyanibash, CC BY 3.0, Wikimedia Commons"
+    },
+    {
+      "category": "outlook",
+      "headline": "3 مواعيد اقتصادية تنتظر عُمان في 2027",
+      "body": "1 أبريل: الفوترة الإلكترونية تصبح إلزامية لكبار المكلّفين. 19 يوليو: بدء نظام ادخار للعاملين الوافدين. الربع الرابع: تشغيل تجريبي مستهدف لقطار عُمان والإمارات.",
+      "source": "عُمان أوبزرفر",
+      "url": "https://www.omanobserver.om/article/1201895/business/economy/ten-economic-milestones-to-watch-in-oman-in-2027",
+      "published": "2026-12-31T17:20"
+    },
+    {
+      "category": "technology",
+      "headline": "حصاد 2026: 43% من العُمانيين جرّبوا الذكاء الاصطناعي",
+      "body": "بحسب مسح وطني في أكتوبر. ومن أبرز خطط القطاع مركز بيانات في صلالة باستثمار متوقع يتجاوز 1.5 مليار دولار، ومرحلته الأولى في النصف الأول من 2028.",
+      "source": "عُمان أوبزرفر",
+      "url": "https://www.omanobserver.om/article/1201887/business/oman-expands-ai-use-in-2026-as-investment-plans-take-shape",
+      "published": "2026-12-31T17:20"
+    }
+  ]
+}
